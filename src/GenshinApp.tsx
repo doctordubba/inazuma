@@ -1783,6 +1783,53 @@ const CHARACTERS = [
       ],
     },
   },
+  {
+    id: "kinich",
+    name: "Kinich",
+    epithet: "Turnfire Hunt · Saurian Hunter of the Scions of the Canopy",
+    element: "dendro",
+    role: "On-Field Dendro Main DPS (Scalespiker Cannon, Burning teams)",
+    weaponType: "Claymore",
+    set: "4pc Obsidian Codex",
+    setAlt: "4pc Unfinished Reverie (runner-up in Burning teams, but not worth farming just for him) · 4pc Deepwood Memories only if no teammate can hold it — Codex on Kinich beats it even with no Deepwood in the team; give Deepwood to Emilie / Kirara / Lauma instead",
+    weapon: "Fang of the Mountain King (signature)",
+    weaponAlt: "A Thousand Blazing Suns (~84 % of signature) · Beacon of the Reed Sea R1 (~79-85 %, best 5★ without a shield) · Serpent Spine R5 (4★ BP, ~89-93 % — needs a shielder) · Earth Shaker R5 (craftable F2P, ~73-78 %) · The Unforged (≈ Earth Shaker when shielded)",
+    talents: "Skill ›› Burst › Normal (Loop Shot and the Cannon both count as Skill DMG)",
+    stats: [
+      { id: "sands", label: "Sands main stat", target: "ATK %" },
+      { id: "goblet", label: "Goblet main stat", target: "Dendro DMG %" },
+      { id: "circlet", label: "Circlet main stat", target: "CRIT DMG (CRIT Rate only if the sheet is under ~45 %)" },
+      { id: "atk", label: "Total ATK", target: "2,000 – 2,300" },
+      { id: "cr", label: "CRIT Rate", target: "45 – 60 % on sheet (Codex adds +40 % in combat)" },
+      { id: "cd", label: "CRIT DMG", target: "180 – 230 %" },
+      { id: "em", label: "Elemental Mastery", target: "skip — Burning damage is minor next to the Cannon; even flat ATK beats EM" },
+      { id: "er", label: "Energy Recharge", target: "100 – 125 %" },
+    ],
+    note: "Almost all of his damage is the Scalespiker Cannon (1,237 % ATK at T10), fired every time he reaches 20 Nightsoul points. Grapple loops alone only guarantee about one Cannon; his A1 adds 7 points every 0.8 s while Desolation-marked enemies are hit by Burning or Burgeon, so an off-field Pyro (Durin, Mavuika, Xiangling) plus extra Dendro (Emilie) is what gets him to 3-4 Cannons per rotation. Obsidian Codex is clear BiS: its +40 % CRIT Rate is why the circlet goes CRIT DMG.",
+    deep: {
+      lore: "A quiet Saurian Hunter of the Scions of the Canopy whose Ancient Name is Malipo. He is strictly practical and names a price for any job. He is bound to a very loud companion, K'uhul Ajaw, the self-styled 'Almighty Dragonlord', who supplies his Burst. Released in v5.0.",
+      kit: [
+        "Canopy Hunter: Riding High (Skill, 18 s CD): enters Nightsoul's Blessing for 10 s, holding up to 20 Nightsoul points and gaining 2 per second passively. Each grapple Loop Shot deals 103.1 % × 2 ATK (T10) and gives 3 points; swinging into a Blind Spot gives 4. At 20 points the next Skill fires the Scalespiker Cannon for 1,237.4 % ATK (T10).",
+        "Hail to the Almighty Dragonlord (Burst, 70 Energy): Ajaw deals Skill-tagged Dendro DMG and repeated Dragon Breath; casting it during Nightsoul's Blessing extends the Blessing by ~1.7 s. A small slice of his damage.",
+        "A1 The Price of Desolation: enemies hit by his Skill during the Blessing gain Desolation. When a Desolation-marked enemy is hit by Burning or Burgeon, Kinich gains 7 Nightsoul points, once per 0.8 s — his main point engine.",
+        "A4 Flame Spirit Pact: when a party member triggers a Nightsoul Burst, he gains a Hunter's Experience stack (15 s, max 2); the next Cannon consumes them for +320 % ATK extra DMG each. Another Natlan unit keeps this running.",
+        "Constellations: C1 Cannon CRIT DMG +100 %; C2 Skill hits cut Dendro RES 30 % and the first Cannon each Blessing deals +100 % DMG with a bigger AoE; C4 restores 5 Energy per Loop Shot / Cannon and +70 % Burst DMG; C6 the Cannon bounces again (~700 % ATK, 1 src).",
+      ],
+      tips: [
+        "Keep Burning up at all times: off-field Pyro plus a Dendro applier. Without Burning or Burgeon he drops to about one guaranteed Cannon per Skill instead of 3-4.",
+        "Always swing into the Blind Spot (+4 points) on entering the Blessing and after each Cannon. Burst right after the Skill to stretch the window, and fit as many Cannons as you can (5 is the high-end goal).",
+        "He is easy to interrupt mid-grapple, so bring a shield (Nicole, Kirara) or a healer. Serpent Spine and The Unforged only perform with a shield; without one use Beacon or Earth Shaker.",
+      ],
+      synergies: [
+        { id: "durin", why: "Best off-field Pyro applier for Kinich: steady Burning plus Dendro / Pyro RES shred. In both top Prydwen teams — Kinich / Durin / Nicole / Emilie, and Kinich / Durin / Nicole / Iansan." },
+        { id: "nicole", why: "Shield plus party ATK buff, and Kinich is fragile while grappling — one guide calls her the most important unit in the Durin team. She also pairs with Durin for Hexerei Secret Rite." },
+        { id: "mavuika", why: "Off-field Pyro sub-DPS and buffer as a Durin replacement; as a Natlan unit she also triggers Nightsoul Bursts for his A4 stacks." },
+        { id: "bennett", why: "ATK buff and healing in the classic Kinich / Emilie / Xiangling / Bennett Burning team; the budget pick." },
+        { id: "kirara", why: "Budget shield and Deepwood holder in the 4★ formula (Kinich + Xiangling or Thoma + Bennett + Kirara) — 1 src." },
+        { id: "lauma", why: "Can hold Deepwood + Thrilling Tales for Dendro RES shred and team buffs, and her Dendro helps sustain Burning. A good fit, not a top-team partner (1 src)." },
+      ],
+    },
+  },
 ];
 
 const ELEMENT_THEME = {
